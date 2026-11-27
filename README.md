@@ -32,6 +32,7 @@ Həkim kartı **Həkim** sahəsindəki dolu qeydləri sayır. Şöbə cədvəli 
 1. `Hospital Report.pbix` faylını Power BI Desktop-da aç.
 2. Şöbə üzrə baxmaq üçün hesabatın solundakı **Şöbə** filtrindən seçim et.
 3. Məlumatı yeniləyərkən Excel faylının yolu ilə bağlı xəta çıxarsa, **File → Options and settings → Data source settings** bölməsindən `Xəstəxana source.xlsx` faylının hazırkı yolunu seç və **Refresh** et.
-4. 
+4. <img width="1143" height="964" alt="image" src="https://github.com/user-attachments/assets/34689949-2423-4e92-8f14-e1649aa9dfc0" />
+
 
 
